@@ -57,10 +57,12 @@ def main():
         raise RuntimeError("file list has %d rows, expected %d" % (len(rows), expected))
     part, n = restore_test(rows)
     print("restore test passed: %s, %d files identical" % (part, n), flush=True)
+    real = upload.server_aliases()  # archive name -> local folder
     before = shutil.disk_usage("D:/").free
     removed = kept = missing = 0
     for sha, size, _, arc in rows:
-        path = os.path.join(upload.HISTORY, arc)
+        top, alias, rest = arc.split("/", 2)
+        path = os.path.join(upload.HISTORY, top, real[alias], rest)
         if not os.path.exists(path):
             missing += 1
         elif os.path.getsize(path) == size and upload.file_sha(path) == sha:

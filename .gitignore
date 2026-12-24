@@ -1,3 +1,5 @@
 stage/
 manifest/
 *.tmp
+alias.json
+__pycache__/

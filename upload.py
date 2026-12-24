@@ -27,14 +27,38 @@ STAGE = os.path.join(HERE, "stage")
 MANIFEST = os.path.join(HERE, "manifest")
 
 
+ALIAS = os.path.join(HERE, "alias.json")  # local only: archive name -> real server folder
+
+
+def server_aliases():
+    """Broker server folders are renamed server-1, server-2 ... in the archive."""
+    if os.path.exists(ALIAS):
+        with open(ALIAS, encoding="utf-8") as h:
+            return json.load(h)
+    real = sorted(os.listdir(os.path.join(HISTORY, "bases")))
+    table = {"server-%d" % (i + 1): name for i, name in enumerate(real)}
+    with open(ALIAS, "w", encoding="utf-8") as h:
+        json.dump(table, h)
+    return table
+
+
+def archive_name(rel, aliases):
+    parts = rel.split("/")
+    if len(parts) < 3 or parts[0] != "bases" or parts[1] not in aliases:
+        raise RuntimeError("unexpected history layout")  # never upload an unrenamed path
+    return "/".join(["bases", aliases[parts[1]]] + parts[2:])
+
+
 def history_files():
+    to_alias = {real: alias for alias, real in server_aliases().items()}
     out = []
     for d, _, fs in os.walk(HISTORY):
         for f in fs:
             ext = os.path.splitext(f)[1].lower()
             if ext in (".hcc", ".hc", ".tkc") or f.lower() == "ticks.dat":
                 p = os.path.join(d, f)
-                out.append((os.path.relpath(p, HISTORY).replace("\\", "/"), p, os.path.getsize(p)))
+                rel = os.path.relpath(p, HISTORY).replace("\\", "/")
+                out.append((archive_name(rel, to_alias), p, os.path.getsize(p)))
     return sorted(out)
 
 
