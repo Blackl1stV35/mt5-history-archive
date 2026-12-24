@@ -62,6 +62,14 @@ def history_files():
     return sorted(out)
 
 
+def names_server(path):
+    """Index files that carry a hash of the broker server name stay out."""
+    if not path.lower().endswith(".csv"):
+        return False
+    with open(path, "rb") as h:
+        return b"server_sha256" in h.readline().lower()
+
+
 def pull_files():
     out = []
     for prefix, root in PULLS:
@@ -71,6 +79,8 @@ def pull_files():
                 low = f.lower()
                 if low.endswith(PULL_EXT) and not any(s in low for s in SKIP_NAME):
                     p = os.path.join(d, f)
+                    if names_server(p):
+                        continue
                     rel = os.path.relpath(p, root).replace("\\", "/")
                     out.append((prefix + "/" + rel, p, os.path.getsize(p)))
     return sorted(out)
