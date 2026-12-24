@@ -1,0 +1,199 @@
+{
+ "parts": {
+  "mt5-history-part-001.tar.zst": {
+   "size": 361738157,
+   "sha256": "999fc3adab62dcbfb15870f32b05ec4689f530cc390fa0dd1d81ed7ba30d96c8",
+   "files": 234,
+   "raw": 1779754033,
+   "digest_checked": true
+  },
+  "mt5-history-part-002.tar.zst": {
+   "size": 441395950,
+   "sha256": "5bfcdc9e695ccfae99679f706de8c3217252071ae9251dc3f8af5d4baeacf5a1",
+   "files": 233,
+   "raw": 1794810729,
+   "digest_checked": true
+  },
+  "mt5-history-part-003.tar.zst": {
+   "size": 298482485,
+   "sha256": "71125666649e0f28aac9a85a60ffbb589d6b04c82a0d596233c3d0182f3e0bc0",
+   "files": 339,
+   "raw": 1790946267,
+   "digest_checked": true
+  },
+  "mt5-history-part-004.tar.zst": {
+   "size": 331489089,
+   "sha256": "0a27cc6f66260b553cbc64abf6a3d58c17b18244fd47a24dbeb5625e8cebb883",
+   "files": 251,
+   "raw": 1785534769,
+   "digest_checked": true
+  },
+  "mt5-history-part-005.tar.zst": {
+   "size": 371941871,
+   "sha256": "d52bdb31bdaf6c4691cb7864925e2d4b5195d9e738f03fbd564c74aa5fc1b209",
+   "files": 184,
+   "raw": 1794926294,
+   "digest_checked": true
+  },
+  "mt5-history-part-006.tar.zst": {
+   "size": 433279471,
+   "sha256": "619c4414e3c8e1a159c312b9c7a5f4310d14ddc9fc49879fbc8725884f22e9aa",
+   "files": 636,
+   "raw": 1796956771,
+   "digest_checked": true
+  },
+  "mt5-history-part-007.tar.zst": {
+   "size": 339007200,
+   "sha256": "63a91d08cafae1def2e0e22bada286eebb9fada44c45de5a6a876d2a34a56b37",
+   "files": 881,
+   "raw": 1785308952,
+   "digest_checked": true
+  },
+  "mt5-history-part-008.tar.zst": {
+   "size": 386769218,
+   "sha256": "68b6f1ac5a8db30edc3004718fdf5057b06fa0946c43c735c532145b0990158d",
+   "files": 144,
+   "raw": 1797775370,
+   "digest_checked": true
+  },
+  "mt5-history-part-009.tar.zst": {
+   "size": 327790359,
+   "sha256": "023471da689e1aac148e9474e2614c43a49bb1b41c6c86137577294bd962502f",
+   "files": 813,
+   "raw": 1794774657,
+   "digest_checked": true
+  },
+  "mt5-history-part-010.tar.zst": {
+   "size": 326857072,
+   "sha256": "97165e0a11c3c01d353af6557b9321669a683b187124ccf705be7ba3e55483df",
+   "files": 780,
+   "raw": 1782056623,
+   "digest_checked": true
+  },
+  "mt5-history-part-011.tar.zst": {
+   "size": 378903002,
+   "sha256": "2e5bd0d88fdd2253e790232c9c39fd1c1ebd61213925e88fbea662b3669bd6d2",
+   "files": 413,
+   "raw": 1788589343,
+   "digest_checked": true
+  },
+  "mt5-history-part-012.tar.zst": {
+   "size": 340960415,
+   "sha256": "5718e3e8bb7b8749d9fb0de0b1bf03dbb573bbdf912f2618a1a7b9fa5b0738e8",
+   "files": 890,
+   "raw": 1799061441,
+   "digest_checked": true
+  },
+  "mt5-history-part-013.tar.zst": {
+   "size": 311967712,
+   "sha256": "7a11591d0c124ce2c0ab9dedf775bba13ea77320956411ab6aa5a7ec7a18a98b",
+   "files": 1153,
+   "raw": 1788281981,
+   "digest_checked": true
+  },
+  "mt5-history-part-014.tar.zst": {
+   "size": 373925461,
+   "sha256": "fe5c205d42e89a8e38de22021bf4fe1cdcc73a68433a4e35f390f06380087d94",
+   "files": 105,
+   "raw": 1791550413,
+   "digest_checked": true
+  },
+  "mt5-history-part-015.tar.zst": {
+   "size": 354285667,
+   "sha256": "f80c1fbd5f6efdcea361a13bdd53c00219ae9dd443bdf08cfe8862d53dd127ee",
+   "files": 122,
+   "raw": 1782516728,
+   "digest_checked": true
+  },
+  "mt5-history-part-016.tar.zst": {
+   "size": 432254194,
+   "sha256": "b829f68574c7c1ea3d34eb2236d22881577ac59d4e3a6614455e036003f9d5f3",
+   "files": 127,
+   "raw": 1797967338,
+   "digest_checked": true
+  },
+  "mt5-history-part-017.tar.zst": {
+   "size": 408880705,
+   "sha256": "a4868b574159a64ce2d357c7092fc4cceb8488c183dadf87c018592d3b48e0a2",
+   "files": 121,
+   "raw": 1790127079,
+   "digest_checked": true
+  },
+  "mt5-history-part-018.tar.zst": {
+   "size": 397976594,
+   "sha256": "f6d5d546626f365b2941cbda970c714c4170c79e1e18566a4ea17e9da92842f8",
+   "files": 97,
+   "raw": 1788369177,
+   "digest_checked": true
+  },
+  "mt5-history-part-019.tar.zst": {
+   "size": 441292076,
+   "sha256": "8012341beb86beb4c627c8ce798336ab550546e6a21901a9d18dab6d16e78bf6",
+   "files": 108,
+   "raw": 1788441218,
+   "digest_checked": true
+  },
+  "mt5-history-part-020.tar.zst": {
+   "size": 421583763,
+   "sha256": "297c2db7f652dd484ad08111580066af654251c7807146e576bdc9ff5c9961b7",
+   "files": 105,
+   "raw": 1789371516,
+   "digest_checked": true
+  },
+  "mt5-history-part-021.tar.zst": {
+   "size": 330781584,
+   "sha256": "08145a28f0721a6ff67327926455b99f5191ac5c77a3eb8cb10d494b3c04c9b5",
+   "files": 243,
+   "raw": 1790541123,
+   "digest_checked": true
+  },
+  "mt5-history-part-022.tar.zst": {
+   "size": 381940528,
+   "sha256": "de06f6c6efeff828e80aacc214aeb36bd726b82b2d143bd322d8b7e8895264ce",
+   "files": 113,
+   "raw": 1796903154,
+   "digest_checked": true
+  },
+  "mt5-history-part-023.tar.zst": {
+   "size": 341183258,
+   "sha256": "96ae58d7edc6f197873a93518dd15f654f3d82f516aaabd05432d1e4a5914d05",
+   "files": 208,
+   "raw": 1794118553,
+   "digest_checked": true
+  },
+  "mt5-history-part-024.tar.zst": {
+   "size": 390672540,
+   "sha256": "18b143d3de08d44b2f423dd389d6b47b7aa70d03ba50aa5fb9a414147aa91802",
+   "files": 134,
+   "raw": 1794827655,
+   "digest_checked": true
+  },
+  "mt5-history-part-025.tar.zst": {
+   "size": 400579508,
+   "sha256": "f1c494f2945e5eced8cf34d09d72f7d4d0448cc87e75f638496054391c09e965",
+   "files": 110,
+   "raw": 1794599533,
+   "digest_checked": true
+  },
+  "mt5-history-part-026.tar.zst": {
+   "size": 390482137,
+   "sha256": "40f400d86027169c83c38be52d3085f103834f3bcc1eb87fbf5365a93b477c33",
+   "files": 263,
+   "raw": 1525482219,
+   "digest_checked": true
+  },
+  "research-pulls.tar.zst": {
+   "size": 343191907,
+   "sha256": "c7526c79f03de03b21b8db50c419e97ad355fb1cf9535bc04cb62e18c1e3eaa2",
+   "files": 1842,
+   "raw": 793035631,
+   "digest_checked": true
+  }
+ },
+ "manifest": {
+  "size": 459428,
+  "sha256": "7fb6ce2babe94ef45b955a77efdea0df066de639dab2cb27bd8593d1a40c71da",
+  "digest_checked": true
+ },
+ "complete": true
+}
