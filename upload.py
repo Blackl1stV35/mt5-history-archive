@@ -156,6 +156,10 @@ def main():
     os.makedirs(STAGE, exist_ok=True)
     os.makedirs(MANIFEST, exist_ok=True)
     state = load_state()
+    if state.get("complete") and "--again" not in sys.argv:
+        # after the local files are deleted, a rerun would overwrite the file list
+        print("already complete; nothing to do")
+        return
     parts = plan()
     total_raw = sum(i[2] for _, items in parts for i in items)
     print("parts %d, files %d, raw GB %.2f" % (len(parts), sum(len(i) for _, i in parts), total_raw / 1e9), flush=True)
